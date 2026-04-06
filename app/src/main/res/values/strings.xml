@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">电子宠物</string>
+    <string name="adoption_title">选择你的宠物</string>
+    <string name="adoption_pet_name_hint">宠物名字</string>
+    <string name="adoption_button">领养</string>
+    <string name="home_feed">喂食</string>
+    <string name="home_water">喂水</string>
+    <string name="home_clean">清洁</string>
+    <string name="home_play">玩耍</string>
+    <string name="home_shop">商店</string>
+    <string name="shop_title">商店</string>
+    <string name="room_living">客厅</string>
+    <string name="room_bedroom">卧室</string>
+    <string name="room_kitchen">厨房</string>
+    <string name="room_bathroom">浴室</string>
+    <string name="room_study">书房</string>
+    <string name="room_playroom">游乐室</string>
+</resources>
